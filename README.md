@@ -2,13 +2,17 @@
 
 Das Projekt basiert auf dem WordClock-Quellcode von **Kater--S**. Vielen Dank für die sehr gute Grundlage, auf der wir aufbauen konnten. Aus dieser Basis ist eine Uhr entstanden, die als stilvolles Detail in Büroräumen hängt. Der Schwerpunkt der Arbeit lag darauf, die Uhr unabhängig vom Netzwerk zu machen: Die aktuelle Version nutzt ein RTC-Modul und kann die Uhrzeit lokal per Tasten einstellen.
 
-![Aktueller Hardwarestand](Dokumentation/Bilder/2026-04-01_aktueller%20Stand%20der%20Hardware.jpg)
+<p align="center">
+  <img src="Dokumentation/Bilder/2026-04-01_aktueller-Stand-der-Hardware.jpg" alt="Aktueller Hardwarestand" height="420">
+</p>
 
 ## Überblick
 
 Die Uhr zeigt die Zeit als Satz in einer beleuchteten Buchstabenmatrix an:
 
-<img href="Dokumentation/Bilder/2026-04-01_aktueller-Stand-der-Hardware.jpg" width="600">
+<p align="center">
+  <img src="Dokumentation/Bilder/Wort-Matrix_Folie.jpg" alt="Wortmatrix-Folie" height="320">
+</p>
 
 Zusätzlich unterstützt die Firmware konfigurierbare Farben, Tag-/Nacht-Helligkeit und zeitgesteuerte Ereignisanzeigen wie Kaffee-, Essens- oder Trinkpausen.
 
@@ -20,7 +24,9 @@ Zusätzlich unterstützt die Firmware konfigurierbare Farben, Tag-/Nacht-Helligk
 - Anzeige: WS2812-LED-Matrix mit 13x13 Feldern
 - Bedienung: zwei Taster zum lokalen Einstellen der Uhrzeit
 
-<img href="Dokumentation/Bilder/Controller_on.jpg" width="600">
+<p align="center">
+  <img src="Dokumentation/Bilder/Controller_on.jpg" alt="Controller im Betrieb" height="320">
+</p>
 
 ## Projektstruktur
 
@@ -105,4 +111,3 @@ Benötigte Arduino-Libraries:
 - `Material/` für Materialliste und Referenzbilder
 - `3D_Printer/` für das gedruckte Raster
 - `Plotter/` für die Wortmatrix-Folie
-
